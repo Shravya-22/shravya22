@@ -1,13 +1,16 @@
-class Solution:
-    def maxProfit(self, prices: List[int]) -> int:
-        l,r = 0,1
-        maxP = 0
-        while r < len(prices):
-            if prices[l]<prices[r]:
-                profit = prices[r]-prices[l]
-                maxP = max(maxP,profit)
-            else:
-                l = r
-            r+=1
-        return maxP
+class Solution(object):
+    def maxProfit(self, prices):
+        minimum = prices[0]
+        maximum_profit = 0
+        for price in prices:
+            if price<minimum:
+                minimum=price
+            profit = price-minimum
+            if profit>maximum_profit:
+                maximum_profit=profit
+        return maximum_profit
+        """
+        :type prices: List[int]
+        :rtype: int
+        """
         
