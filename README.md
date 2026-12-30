@@ -12,6 +12,7 @@
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Shravya-22/shravya22/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Shravya-22/shravya22/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shravya-22/shravya22/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/Shravya-22/shravya22/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Shravya-22/shravya22/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/Shravya-22/shravya22/tree/master/0905-sort-array-by-parity) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shravya-22/shravya22/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -33,6 +34,7 @@
 | ------- |
 | [0049-group-anagrams](https://github.com/Shravya-22/shravya22/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Shravya-22/shravya22/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Shravya-22/shravya22/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Shravya-22/shravya22/tree/master/0349-intersection-of-two-arrays) |
 | [0905-sort-array-by-parity](https://github.com/Shravya-22/shravya22/tree/master/0905-sort-array-by-parity) |
 ## Divide and Conquer
@@ -75,6 +77,7 @@
 | [0013-roman-to-integer](https://github.com/Shravya-22/shravya22/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/Shravya-22/shravya22/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/Shravya-22/shravya22/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/Shravya-22/shravya22/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Shravya-22/shravya22/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/Shravya-22/shravya22/tree/master/0387-first-unique-character-in-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/Shravya-22/shravya22/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -82,6 +85,7 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shravya-22/shravya22/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0268-missing-number](https://github.com/Shravya-22/shravya22/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Shravya-22/shravya22/tree/master/0349-intersection-of-two-arrays) |
 ## Queue
 |  |
@@ -101,9 +105,14 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/Shravya-22/shravya22/tree/master/0013-roman-to-integer) |
+| [0268-missing-number](https://github.com/Shravya-22/shravya22/tree/master/0268-missing-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Shravya-22/shravya22/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/Shravya-22/shravya22/tree/master/1480-running-sum-of-1d-array) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/Shravya-22/shravya22/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
